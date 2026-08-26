@@ -19,7 +19,8 @@ This project demonstrates clean layered backend architecture:
 
 Start App + Database Together:
 Run the full stack with a single command:
-docker compose up --build
+"docker compose up --build"
+
 The API will be live and interactive at http://localhost:8000/docs
 
 How Data Persistence Was Verified
@@ -34,5 +35,3 @@ Data persistence across container restarts was tested and proven using the follo
 4. Restarted Stack: Executed docker compose up -d to spin up a fresh set of containers.
 
 5. Confirmed Data Survival: Sent a GET request to /tasks after the restart. Task ID 4 ("Persistence Test Task") was still intact because the PostgreSQL database files are saved in the persistent Docker volume (postgres_data mounted at /var/lib/postgresql/data).
-
-
